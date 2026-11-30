@@ -106,6 +106,20 @@ button:disabled{opacity:.5;cursor:default}
 .steps li{display:flex;gap:22px;align-items:baseline;padding:17px 0;border-bottom:1px solid rgba(200,178,138,.16);font-family:var(--serif);font-size:22px}
 .steps li:last-child{border:0}
 .steps small{font-size:15px;font-style:italic;color:var(--gold);min-width:24px}
+.steps.two{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:30px;max-width:540px}
+.steps.two li{font-size:18px;padding:11px 0;border-bottom:1px solid rgba(200,178,138,.16)}
+.browser{background:#fff;overflow:hidden}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#ECE8E1}
+.browser .bar i{width:8px;height:8px;border-radius:50%;background:#CFC8BC}
+.browser .bar span{margin-left:12px;flex:1;background:#fff;border-radius:4px;font-size:10.5px;color:#6b665e;padding:3px 10px;letter-spacing:.02em}
+.browser .banner{display:block;width:100%;aspect-ratio:5/1;object-fit:cover}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px}
+.cats figure{margin:0}
+.cats img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#f4f2ee;transition:transform .6s}
+.browser:hover .cats img{transform:scale(1.03)}
+.cats figcaption{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#3a3833;text-align:center;margin-top:7px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.shots img{display:block;width:100%;aspect-ratio:506/900;object-fit:cover}
 
 /* team */
 .team{padding:150px 40px;background:var(--ink);border-top:1px solid rgba(200,178,138,.12)}
@@ -226,7 +240,18 @@ footer span{color:var(--gold)}
       <a class="link" href="https://shiill.com" target="_blank" rel="noopener">Visit shiill.com</a>
     </div>
     <a class="frame reveal" href="https://shiill.com" target="_blank" rel="noopener">
-      <div class="plate"><b>SHIILL</b><i></i><span>From a blank page to a live store</span></div>
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>shiill.com</span></div>
+        <img class="banner" src="https://shiill.com/wp-content/uploads/2026/10/banner-1-1536x307.jpg" alt="Shiill.com home page banner" loading="lazy">
+        <div class="cats">
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/10/home-deco-category-300x300.jpg" alt="Home deco" loading="lazy"><figcaption>Home deco</figcaption></figure>
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/10/bed-and-bath-300x300.jpg" alt="Bed and bath" loading="lazy"><figcaption>Bed &amp; bath</figcaption></figure>
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/11/reed-diffusers-2-1-300x300.jpg" alt="Reed diffusers" loading="lazy"><figcaption>Diffusers</figcaption></figure>
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/10/Kitchen-dinning-300x300.jpg" alt="Kitchenware" loading="lazy"><figcaption>Kitchenware</figcaption></figure>
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/11/Lighting-300x300.jpg" alt="Table lamps" loading="lazy"><figcaption>Lighting</figcaption></figure>
+          <figure><img src="https://shiill.com/wp-content/uploads/2026/11/Furniture-300x300.jpg" alt="Furniture" loading="lazy"><figcaption>Furniture</figcaption></figure>
+        </div>
+      </div>
     </a>
   </div>
 </section>
@@ -238,16 +263,22 @@ footer span{color:var(--gold)}
       <p class="eyebrow">Growth strategy · Ziid · In progress</p><span class="rule"></span>
       <h2>The growth strategy behind Lebanon's <em>live shopping</em> app.</h2>
       <p class="lead" style="margin-top:24px">Ziid lets people buy and sell through live streams and real time bidding, from collectibles to cosmetics. Blanko is building its Lebanon growth strategy: who to win, how to win them, and the plan to get there.</p>
-    </div>
-    <div class="frame reveal">
-      <ol class="steps" style="padding:10px 26px">
+      <ol class="steps two">
         <li><small>01</small>Audit and insights</li>
         <li><small>02</small>Positioning and brand</li>
-        <li><small>03</small>Growth plan for buyers and sellers</li>
-        <li><small>04</small>Content pillars and calendar</li>
+        <li><small>03</small>Growth plan</li>
+        <li><small>04</small>Content calendar</li>
         <li><small>05</small>Media plan</li>
         <li><small>06</small>Roadmap and KPIs</li>
       </ol>
+      <a class="link" href="https://play.google.com/store/apps/details?id=com.zeed.id1765475145419" target="_blank" rel="noopener">See Ziid on Google Play</a>
+    </div>
+    <div class="frame reveal">
+      <div class="shots">
+        <img src="https://play-lh.googleusercontent.com/tieP4xm6VyzEk15-UIFo8z31lUtx6e9Yre6EzRUAYIn1vXpQ_xdlUNcaf5e7NGntnQuHdOfk-iGyae2Nt8n1TQ=h900" alt="Ziid live shopping app" loading="lazy">
+        <img src="https://play-lh.googleusercontent.com/iSRrYhYUIyMr9Q1JAH5Nm-M3WG1kEXC_SDbdx40jLkOCnn_FPNKL1-T66KD-j-79J10_PJrQJVOzm0ccXVUrS0k=h900" alt="Bid or buy instantly on Ziid" loading="lazy">
+        <img src="https://play-lh.googleusercontent.com/akXO8KPcDdbarpenxYBtLmqjOT3vDTViXl8L-TcMyVZMbs3HlLlAUzWtib811Xy2ZM8ZNPFxT8NcYfKlT7hf=h900" alt="Shop everything you love on Ziid" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
