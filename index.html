@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blanko · By recommendation only</title>
+<meta name="description" content="Blanko is a marketing, content and web studio across Lebanon and the GCC. We have never advertised. Every client found us through someone they trust.">
+<meta property="og:title" content="Blanko · By recommendation only">
+<meta property="og:description" content="You're here because someone told you about us.">
+<meta name="theme-color" content="#0A0A09">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A09'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23F3EEE4'%3EB%3C/text%3E%3Crect x='22' y='49' width='20' height='1.6' fill='%23C8B28A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0A0A09;--graphite:#1A1917;--ivory:#F3EEE4;--soft:rgba(243,238,228,.74);--mute:rgba(243,238,228,.44);--gold:#C8B28A;--deep:#A68B58;--line:rgba(200,178,138,.32);--serif:"Crimson Text",Georgia,serif;--sans:Inter,"Helvetica Neue",Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:var(--ink)}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px 40px;background:linear-gradient(var(--ink),rgba(10,10,9,0));transition:background .4s}
+nav .mark{font-family:var(--serif);font-size:16px;letter-spacing:.42em;padding-left:.42em}
+nav ul{display:flex;gap:34px;list-style:none}
+nav ul a{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);transition:color .3s}
+nav ul a:hover{color:var(--gold)}
+
+/* shared */
+.eyebrow{font-size:10.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+.rule{display:block;width:44px;height:1px;background:var(--gold);margin:26px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4.6vw,58px);line-height:1.08}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+.lead{font-family:var(--serif);font-size:21px;line-height:1.55;color:var(--soft);max-width:540px}
+section{position:relative;scroll-snap-align:start}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:110px 24px 70px;background:radial-gradient(120% 80% at 50% 0%,#191816 0%,#0d0d0c 55%,var(--ink) 100%)}
+.hero .wrap{max-width:620px;width:100%;text-align:center}
+.logo{display:inline-flex;flex-direction:column;align-items:center}
+.logo b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:.5em;padding-left:.5em}
+.logo i{display:block;width:46px;height:1px;background:var(--gold);margin:14px 0 12px}
+.logo span{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--soft)}
+.hero .eyebrow{display:flex;align-items:center;justify-content:center;gap:16px;margin:46px 0 24px;padding-left:.42em}
+.hero .eyebrow:before,.hero .eyebrow:after{content:"";width:38px;height:1px;background:var(--line)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6.2vw,64px);line-height:1.06}
+.hero .lead{margin:24px auto 44px;max-width:480px}
+.hero .lead i{color:var(--ivory)}
+form{text-align:left;max-width:420px;margin:0 auto}
+.field{margin-bottom:26px}
+.field label{display:block;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.field input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(243,238,228,.2);padding:6px 0 10px;font-family:var(--serif);font-size:23px;color:var(--ivory);outline:none;border-radius:0;transition:border-color .5s}
+.field input::placeholder{color:rgba(243,238,228,.24);font-style:italic}
+.field input:focus{border-bottom-color:var(--gold)}
+button{display:block;width:100%;margin-top:10px;padding:18px;background:transparent;color:var(--ivory);border:1px solid var(--gold);font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.42em;padding-left:calc(18px + .42em);text-transform:uppercase;cursor:pointer;position:relative;overflow:hidden;transition:color .5s;z-index:0}
+button:before{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.2,.7,.2,1);z-index:-1}
+button:hover{color:var(--ink)}button:hover:before{transform:scaleX(1)}
+button:disabled{opacity:.5;cursor:default}
+.msg{font-size:12px;letter-spacing:.08em;text-align:center;min-height:16px;margin-top:12px;color:var(--mute)}
+.done{text-align:center;padding:10px 0}
+.done h3{font-family:var(--serif);font-weight:400;font-style:italic;font-size:40px;color:var(--gold);margin-bottom:10px}
+.done p{font-family:var(--serif);font-size:20px;line-height:1.55;color:var(--soft)}
+.hp{position:absolute;left:-9999px;opacity:0}
+.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:9.5px;letter-spacing:.38em;text-transform:uppercase;color:var(--mute)}
+.scroll:after{content:"";display:block;width:1px;height:34px;background:var(--line);margin:12px auto 0}
+
+/* about */
+.about{padding:150px 40px;background:var(--ink);border-top:1px solid rgba(200,178,138,.12)}
+.about .in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;gap:80px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:42px 48px;align-content:start;padding-top:8px}
+.services div{border-top:1px solid var(--line);padding-top:18px}
+.services small{font-family:var(--serif);font-size:15px;color:var(--gold);font-style:italic}
+.services h3{font-family:var(--serif);font-weight:400;font-size:25px;margin:4px 0 8px}
+.services p{font-size:14px;color:var(--mute);line-height:1.6}
+
+/* gallery: one project per screen */
+.work{min-height:100vh;display:flex;align-items:center;padding:110px 40px 80px;border-top:1px solid rgba(200,178,138,.12)}
+.work:nth-of-type(odd){background:var(--graphite)}
+.work .in{max-width:1160px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.num{font-family:var(--serif);font-size:15px;color:var(--mute);margin-bottom:22px;display:flex;gap:14px;align-items:center}
+.num:after{content:"";width:60px;height:1px;background:var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:30px}
+.tags span{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+.tags span:before{content:"·";color:var(--gold);margin-right:18px}
+.tags span:first-child:before{display:none}
+.stats{display:flex;gap:48px;margin-top:42px}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--ivory)}
+.stats small{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.link{display:inline-block;margin-top:38px;font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:6px;transition:border-color .4s}
+.link:hover{border-color:var(--gold)}
+.frame{position:relative;border:1px solid var(--line);padding:14px}
+.frame:before{content:"";position:absolute;inset:5px;border:1px solid rgba(200,178,138,.1);pointer-events:none}
+.eps{display:grid;gap:14px}
+.ep{display:grid;grid-template-columns:46% 1fr;gap:18px;align-items:center}
+.ep img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;filter:saturate(.85);transition:filter .5s}
+.ep:hover img{filter:none}
+.ep strong{display:block;font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.25}
+.ep span{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+.plate{aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(90% 90% at 50% 30%,#22211e,#121210)}
+.plate b{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,64px);letter-spacing:.22em;padding-left:.22em}
+.plate i{display:block;width:40px;height:1px;background:var(--gold);margin:20px 0}
+.plate span{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--soft);max-width:300px}
+.steps{list-style:none}
+.steps li{display:flex;gap:22px;align-items:baseline;padding:17px 0;border-bottom:1px solid rgba(200,178,138,.16);font-family:var(--serif);font-size:22px}
+.steps li:last-child{border:0}
+.steps small{font-size:15px;font-style:italic;color:var(--gold);min-width:24px}
+
+/* team */
+.team{padding:150px 40px;background:var(--ink);border-top:1px solid rgba(200,178,138,.12)}
+.team .in{max-width:1160px;margin:0 auto}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:70px}
+.person .mono{aspect-ratio:4/5;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:64px;letter-spacing:.08em;color:var(--gold);background:radial-gradient(90% 70% at 50% 25%,#1f1e1b,#0f0f0e);margin-bottom:24px}
+.person h3{font-family:var(--serif);font-weight:600;font-size:25px}
+.person p{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+
+/* close */
+.close{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 60px;background:radial-gradient(110% 80% at 50% 100%,#191816 0%,var(--ink) 65%);border-top:1px solid rgba(200,178,138,.12)}
+.close .rule{margin:26px auto}
+.contacts{display:flex;justify-content:center;gap:70px;margin-top:54px;text-align:left}
+.contacts b{display:block;font-family:var(--serif);font-weight:600;font-size:21px}
+.contacts small{display:block;font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:4px 0 12px}
+.contacts a{display:block;font-size:14px;color:var(--soft);line-height:1.9;transition:color .3s}
+.contacts a:hover{color:var(--gold)}
+.cta{display:inline-block;margin-top:54px;padding:18px 40px;border:1px solid var(--gold);font-size:11px;letter-spacing:.42em;text-transform:uppercase;transition:background .5s,color .5s}
+.cta:hover{background:var(--gold);color:var(--ink)}
+footer{padding:28px 40px;display:flex;justify-content:space-between;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(243,238,228,.32);border-top:1px solid rgba(200,178,138,.12)}
+footer span{color:var(--gold)}
+
+@media (max-width:900px){
+  html{scroll-snap-type:none}
+  nav{padding:18px 22px}nav ul{display:none}
+  .about,.team{padding:100px 22px}
+  .about .in,.work .in{grid-template-columns:1fr;gap:48px}
+  .work{padding:100px 22px 70px;min-height:auto}
+  .services{grid-template-columns:1fr;gap:30px}
+  .people{grid-template-columns:1fr;gap:44px;max-width:360px}
+  .stats{gap:30px}.stats b{font-size:38px}
+  .contacts{flex-direction:column;gap:34px;align-items:center;text-align:center}
+  footer{flex-direction:column;gap:10px;text-align:center;padding:24px}
+}
+@media (max-width:520px){
+  .logo b{font-size:24px}
+  .hero .eyebrow{font-size:9px;gap:10px;letter-spacing:.3em;white-space:nowrap}
+  .hero .eyebrow:before,.hero .eyebrow:after{width:18px}
+  .lead{font-size:18px}
+  .field input{font-size:20px}
+  .ep{grid-template-columns:42% 1fr;gap:14px}.ep strong{font-size:17px}
+  .steps li{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="mark" href="#top">BLANKO</a>
+  <ul><li><a href="#about">Studio</a></li><li><a href="#work">Work</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="logo reveal"><b>BLANKO</b><i></i><span>Recommended ever since</span></div>
+    <p class="eyebrow reveal">By recommendation only</p>
+    <h1 class="reveal">You're here because <em>someone</em> told you about us.</h1>
+    <p class="lead reveal">We've never advertised. Every brand we work with found us the same way you did, <i>through someone they trust.</i> Leave your details and we'll reach out personally.</p>
+    <form id="f" class="reveal">
+      <div class="field"><label for="e">Your email</label><input id="e" type="email" name="email" required placeholder="you@company.com"></div>
+      <div class="field"><label for="r">Who sent you</label><input id="r" type="text" name="referrer" required placeholder="Their name"></div>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Contact us</button>
+      <p class="msg" id="m"></p>
+    </form>
+  </div>
+  <a class="scroll" href="#about">Selected work</a>
+</section>
+
+<section class="about" id="about">
+  <div class="in">
+    <div class="reveal">
+      <p class="eyebrow">The studio</p><span class="rule"></span>
+      <h2>Built end to end.<br><em>Recommended</em> ever since.</h2>
+      <p class="lead" style="margin-top:28px">Blanko is a marketing, content and web studio based in Lebanon, working across the GCC. We take brands from the first idea to the finished product: the strategy, the creative, the production and the platforms that carry it.</p>
+    </div>
+    <div class="services reveal">
+      <div><small>01</small><h3>Strategy</h3><p>Positioning, growth plans, go to market and media planning.</p></div>
+      <div><small>02</small><h3>Brand &amp; creative</h3><p>Identity, design, scripts and campaign concepts.</p></div>
+      <div><small>03</small><h3>Content &amp; production</h3><p>Podcasts, video, Shorts, social content and post production.</p></div>
+      <div><small>04</small><h3>Websites &amp; ecommerce</h3><p>Websites, online stores, landing pages and ERP integration.</p></div>
+      <div><small>05</small><h3>Performance</h3><p>Google Ads, Meta Ads, SEO, GEO and AEO.</p></div>
+      <div><small>06</small><h3>CRM</h3><p>Customer journeys that turn attention into revenue.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="in">
+    <div class="reveal">
+      <p class="num">01</p>
+      <p class="eyebrow">Podcast &amp; video · Unplugged with iSolution</p><span class="rule"></span>
+      <h2>A business and tech podcast for Saudi Arabia and the GCC, made from <em>A to Z.</em></h2>
+      <p class="lead" style="margin-top:24px">Long form conversations with leaders from Google Cloud, Zid, Katara and the region's fastest growing companies, in Arabic and English. Blanko runs the full show, from the idea on paper to the ad that puts it in front of the right audience.</p>
+      <div class="tags"><span>Strategy</span><span>Scripts</span><span>Creative direction</span><span>Production</span><span>Post production</span><span>Shorts</span><span>Paid distribution</span></div>
+      <div class="stats"><div><b>157K</b><small>Subscribers</small></div><div><b>115</b><small>Videos</small></div><div><b>2</b><small>Languages</small></div></div>
+      <a class="link" href="https://www.youtube.com/@unpluggedwithisolution" target="_blank" rel="noopener">Watch on YouTube</a>
+    </div>
+    <div class="frame reveal">
+      <div class="eps">
+        <a class="ep" href="https://www.youtube.com/watch?v=T0ydGVKgmDI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/T0ydGVKgmDI/hqdefault.jpg" alt="Bilal Alsabbah episode" loading="lazy"><div><strong>Bilal Alsabbah on Saudi megaprojects</strong><span>Episode 26</span></div></a>
+        <a class="ep" href="https://www.youtube.com/watch?v=xgvpZ1d5S68" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xgvpZ1d5S68/hqdefault.jpg" alt="Abdullah Amiri episode" loading="lazy"><div><strong>Abdullah Amiri on AI breaking the rules</strong><span>Episode 25</span></div></a>
+        <a class="ep" href="https://www.youtube.com/watch?v=pphXz-vT7ho" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/pphXz-vT7ho/hqdefault.jpg" alt="Hussam Almarzooq episode" loading="lazy"><div><strong>Hussam Almarzooq, Zid</strong><span>Arabic</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work">
+  <div class="in">
+    <div class="reveal">
+      <p class="num">02</p>
+      <p class="eyebrow">Ecommerce · Shiill.com</p><span class="rule"></span>
+      <h2>Lebanon's online home store, built from <em>scratch.</em></h2>
+      <p class="lead" style="margin-top:24px">Modern tableware, lighting and homeware, delivered across Lebanon. Blanko took Shiill from a blank page to a live store, connected to Odoo so products, stock and orders run from one system.</p>
+      <div class="tags"><span>Strategy</span><span>UX &amp; design</span><span>Store build</span><span>Odoo integration</span><span>Mobile first</span><span>Launch</span></div>
+      <a class="link" href="https://shiill.com" target="_blank" rel="noopener">Visit shiill.com</a>
+    </div>
+    <a class="frame reveal" href="https://shiill.com" target="_blank" rel="noopener">
+      <div class="plate"><b>SHIILL</b><i></i><span>From a blank page to a live store</span></div>
+    </a>
+  </div>
+</section>
+
+<section class="work">
+  <div class="in">
+    <div class="reveal">
+      <p class="num">03</p>
+      <p class="eyebrow">Growth strategy · Ziid · In progress</p><span class="rule"></span>
+      <h2>The growth strategy behind Lebanon's <em>live shopping</em> app.</h2>
+      <p class="lead" style="margin-top:24px">Ziid lets people buy and sell through live streams and real time bidding, from collectibles to cosmetics. Blanko is building its Lebanon growth strategy: who to win, how to win them, and the plan to get there.</p>
+    </div>
+    <div class="frame reveal">
+      <ol class="steps" style="padding:10px 26px">
+        <li><small>01</small>Audit and insights</li>
+        <li><small>02</small>Positioning and brand</li>
+        <li><small>03</small>Growth plan for buyers and sellers</li>
+        <li><small>04</small>Content pillars and calendar</li>
+        <li><small>05</small>Media plan</li>
+        <li><small>06</small>Roadmap and KPIs</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="in">
+    <div class="reveal">
+      <p class="eyebrow">The team</p><span class="rule"></span>
+      <h2>Small by design. <em>Personal</em> by choice.</h2>
+    </div>
+    <div class="people">
+      <div class="person reveal"><div class="mono">ND</div><h3>Nour Daniel</h3><p>Founder &amp; GM</p></div>
+      <div class="person reveal"><div class="mono">KK</div><h3>Kevin Khalil</h3><p>Co Founder &amp; CMO</p></div>
+      <div class="person reveal"><div class="mono">NR</div><h3>Nancy Rahme</h3><p>Creative Director</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="close" id="contact">
+  <div class="reveal">
+    <p class="eyebrow">By recommendation only</p><span class="rule"></span>
+    <h2>The best introductions<br>are <em>personal.</em></h2>
+    <div class="contacts">
+      <div><b>Nour Daniel</b><small>Founder &amp; GM</small><a href="mailto:nourdaniel@blnko.me">nourdaniel@blnko.me</a><a href="tel:+96171808500">+961 71 808 500</a></div>
+      <div><b>Kevin Khalil</b><small>Co Founder &amp; CMO</small><a href="mailto:kevin.khalil@blnko.me">kevin.khalil@blnko.me</a><a href="tel:+96170011160">+961 70 011 160</a></div>
+    </div>
+    <a class="cta" href="#top">Leave your details</a>
+  </div>
+</section>
+
+<footer><div>Blanko <span>·</span> Recommended ever since</div><div>Lebanon <span>·</span> GCC</div></footer>
+
+<script>
+var U='https://script.google.com/macros/s/AKfycbxvu0dJZRibfpOVImHfMcZJmiFxJmxV1j87sKc8SXBjz8ZdwQQanL2kSiGSbMVq3klN/exec';
+var f=document.getElementById('f'),m=document.getElementById('m'),T0=Date.now();
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var b=f.querySelector('button');b.disabled=true;m.textContent='Sending';
+  fetch(U,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:f.email.value,referrer:f.referrer.value,website:f.website.value,k:'blnko-wom-7Qx2',t:String(Date.now()-T0)})})
+  .then(function(){f.outerHTML='<div class="done"><h3>Thank you.</h3><p>Any friend of theirs is a friend of ours.<br>We\'ll be in touch personally, very soon.</p></div>';})
+  .catch(function(){b.disabled=false;m.textContent='Something went wrong. Please write to kevin.khalil@blnko.me';});
+});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el,i){if(io){el.style.transitionDelay=(el.closest('.hero')?i*0.15:0)+'s';io.observe(el);}else el.classList.add('on');});
+</script>
+</body>
+</html>
